@@ -25,3 +25,21 @@ msgstr "延迟交货"
 #, python-format
 msgid "Receipts due"
 msgstr "待收货"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "%(qty)s %(uom)s available"
+msgstr "可用 %(qty)s %(uom)s"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock, %(qty)s %(uom)s coming"
+msgstr "缺货，即将到货 %(qty)s %(uom)s"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock"
+msgstr "缺货"
