@@ -25,3 +25,21 @@ msgstr "การจัดส่งล่าช้า"
 #, python-format
 msgid "Receipts due"
 msgstr "สินค้าเข้าที่ถึงกำหนด"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "%(qty)s %(uom)s available"
+msgstr "คงเหลือ %(qty)s %(uom)s"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock, %(qty)s %(uom)s coming"
+msgstr "สินค้าหมด กำลังเข้า %(qty)s %(uom)s"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock"
+msgstr "สินค้าหมด"
