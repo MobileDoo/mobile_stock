@@ -25,3 +25,21 @@ msgstr "지연된 배송"
 #, python-format
 msgid "Receipts due"
 msgstr "입고 예정"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "%(qty)s %(uom)s available"
+msgstr "재고 %(qty)s %(uom)s"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock, %(qty)s %(uom)s coming"
+msgstr "품절, %(qty)s %(uom)s 입고 예정"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock"
+msgstr "품절"
