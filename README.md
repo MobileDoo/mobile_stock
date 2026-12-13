@@ -1,6 +1,6 @@
 # Mobile Inventory
 
-![Odoo 17.0](https://img.shields.io/badge/Odoo-17.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 17.0.1.0.0](https://img.shields.io/badge/version-17.0.1.0.0-informational)
+![Odoo 17.0](https://img.shields.io/badge/Odoo-17.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 17.0.1.1.0](https://img.shields.io/badge/version-17.0.1.1.0-informational)
 
 > Barcode scanning in the MobileDoo app: product lookup, receipts/deliveries, inventory counts.
 

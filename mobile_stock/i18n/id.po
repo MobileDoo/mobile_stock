@@ -25,3 +25,23 @@ msgstr "Pengiriman terlambat"
 #, python-format
 msgid "Receipts due"
 msgstr "Penerimaan jatuh tempo"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+#, python-format
+msgid "%(qty)s %(uom)s available"
+msgstr "%(qty)s %(uom)s tersedia"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+#, python-format
+msgid "Out of stock, %(qty)s %(uom)s coming"
+msgstr "Stok habis, %(qty)s %(uom)s akan datang"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock"
+msgstr "Stok habis"

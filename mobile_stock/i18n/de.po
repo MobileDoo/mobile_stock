@@ -25,3 +25,23 @@ msgstr "Verspätete Lieferungen"
 #, python-format
 msgid "Receipts due"
 msgstr "Fällige Wareneingänge"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+#, python-format
+msgid "%(qty)s %(uom)s available"
+msgstr "%(qty)s %(uom)s verfügbar"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+#, python-format
+msgid "Out of stock, %(qty)s %(uom)s coming"
+msgstr "Nicht vorrätig, %(qty)s %(uom)s im Zulauf"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_form_spec.py:0
+msgid "Out of stock"
+msgstr "Nicht vorrätig"
