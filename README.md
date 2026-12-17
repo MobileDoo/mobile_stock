@@ -53,12 +53,25 @@ The addon is the `mobile_stock/` folder at the root of the repository, so the re
 
 To upgrade after pulling a newer version: `odoo -d <database> -u mobile_stock --stop-after-init`.
 
+### Full installation guide
+
+Step by step, from the modules to the phones: server configuration, rights, home screens per role, push notifications and an acceptance checklist. [Installation guide](https://mobiledoo.pages.dev/install/) ([PDF](https://mobiledoo.pages.dev/install/MobileDoo-00-Installation-Guide.pdf)), also in Vietnamese: [Hướng dẫn cài đặt](https://mobiledoo.pages.dev/install/vi/).
+
+## Get the app
+
+![QR code of MobileDoo on the App Store](mobile_stock/static/description/app-store-qr.png)
+
+- **iPhone**: [MobileDoo on the App Store](https://apps.apple.com/app/id6825443302) (or scan the code with the iPhone camera).
+- **Android**: coming soon on Google Play (in testing).
+
+Open the app, scan the QR code of *Settings › Mobile* in Odoo (or type the server address) and sign in with your Odoo account.
+
 ## How it works
 
 | Endpoint | Request | Response |
 |---|---|---|
 | `/stock/summary` | `{}` | Open / ready transfers per type, pending counts, default location, `version` |
-| `/stock/lookup` | `{"code"}` | `{"type": "product" | "picking" | "location" | "none", ...}` with stock by location |
+| `/stock/lookup` | `{"code"}` | `{"type": "product" \| "picking" \| "location" \| "none", ...}` with stock by location |
 | `/stock/locations` | `{}` | Internal locations `[{id, name, barcode}]` |
 | `/stock/picking/get` | `{"id"}` | Transfer with lines (`demand`, counted `quantity`, `picked`) |
 | `/stock/picking/scan` | `{"id", "code"}` | Transfer after adding one unit (or packaging quantity) |
