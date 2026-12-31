@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ready to print; the company changes them as it likes (noupdate). -->
+<odoo noupdate="1">
+    <record id="label_product" model="mobile.label.template">
+        <field name="name">Product 50 × 30</field>
+        <field name="sequence">1</field>
+    </record>
+    <record id="label_product_price" model="mobile.label.template">
+        <field name="name">Product with price 50 × 30</field>
+        <field name="sequence">2</field>
+        <field name="show_price" eval="True"/>
+        <field name="show_reference" eval="False"/>
+    </record>
+    <record id="label_lot" model="mobile.label.template">
+        <field name="name">Lot / serial number 50 × 30</field>
+        <field name="kind">lot</field>
+        <field name="sequence">3</field>
+        <field name="show_expiry" eval="True"/>
+        <field name="show_reference" eval="False"/>
+    </record>
+    <record id="label_location" model="mobile.label.template">
+        <field name="name">Location 50 × 30</field>
+        <field name="kind">location</field>
+        <field name="sequence">4</field>
+        <field name="text_size">large</field>
+    </record>
+</odoo>

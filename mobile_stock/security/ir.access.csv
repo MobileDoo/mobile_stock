@@ -1,0 +1,11 @@
+id,name,model_id,group_id/id,operation,domain
+access_label_template_user,label template user,mobile.label.template,stock.group_stock_user,r,
+access_label_template_manager,label template manager,mobile.label.template,stock.group_stock_manager,crud,
+rule_label_template_company,Label templates: allowed companies,mobile.label.template,,crud,"[('company_id', 'in', company_ids + [False])]"
+access_label_printer_user,label printer user,mobile.label.printer,stock.group_stock_user,r,
+access_label_printer_manager,label printer manager,mobile.label.printer,stock.group_stock_manager,crud,
+rule_label_printer_company,Label printers: allowed companies,mobile.label.printer,,crud,"[('company_id', 'in', company_ids)]"
+access_product_code_user,product code user,mobile.product.code,stock.group_stock_user,r,
+access_product_code_manager,product code manager,mobile.product.code,stock.group_stock_manager,crud,
+rule_product_code_company,Additional product codes: allowed companies,mobile.product.code,,crud,"[('company_id', 'in', company_ids)]"
+access_receive_batch_system,received batch system,mobile.receive.batch,base.group_system,r,
