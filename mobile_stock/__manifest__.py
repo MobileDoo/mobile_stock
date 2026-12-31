@@ -1,14 +1,20 @@
 {
     'name': 'Mobile Inventory',
-    'version': '17.0.1.1.0',
-    'summary': 'Barcode scanning in the MobileDoo app: product lookup, receipts/deliveries, inventory counts',
+    'version': '17.0.1.4.0',
+    'summary': 'Barcode scanning in the MobileDoo app: product lookup, receipts/deliveries, inventory counts, labels',
     'category': 'Inventory/Inventory',
     'author': 'MobileDoo',
     'license': 'LGPL-3',
     'website': 'https://mobiledoo.pages.dev/',
     'images': ['static/description/banner.png'],
     'depends': ['mobile_connector', 'stock'],
-    'data': [],
+    'data': [
+        'security/ir.model.access.csv',
+        'security/security.xml',
+        'data/label_templates.xml',
+        'views/mobile_label_views.xml',
+        'views/mobile_product_code_views.xml',
+    ],
     'installable': True,
     'auto_install': True,
 }

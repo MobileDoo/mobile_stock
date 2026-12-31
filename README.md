@@ -1,8 +1,8 @@
 # Mobile Inventory
 
-![Odoo 17.0](https://img.shields.io/badge/Odoo-17.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 17.0.1.1.0](https://img.shields.io/badge/version-17.0.1.1.0-informational)
+![Odoo 17.0](https://img.shields.io/badge/Odoo-17.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 17.0.1.4.0](https://img.shields.io/badge/version-17.0.1.4.0-informational)
 
-> Barcode scanning in the MobileDoo app: product lookup, receipts/deliveries, inventory counts.
+> Barcode scanning in the MobileDoo app: product lookup, receipts/deliveries, inventory counts, labels.
 
 Odoo 17 addon of [MobileDoo](https://github.com/MobileDoo) (`mobile_stock`).
 
@@ -24,6 +24,18 @@ validation rules are Odoo's own.
   scanned quantity is mirrored to its `qty_picked`).
 - **Inventory count** written to `stock.quant` in inventory mode: the count waits in *Inventory > Physical Inventory* until applied;
   inventory administrators can apply it immediately.
+- **Counting a whole shelf**: scan the shelf label, then the goods one after another; counting goes on without network. Before anything
+  is written the app shows what differs from Odoo and what was not scanned (never set to 0 without being told to). Goods that moved
+  while counting are asked again, the rest is saved. Goods in packages or of other owners are reported and left alone.
+- **Hands-free receiving**: the phone on a stand, goods pass under the camera, a sound tells what each scan did. Count one by one, or scan
+  and type the quantity. The phone counts by itself and sends in the background: no waiting, no double counting, two people can work on
+  one receipt. Unknown supplier codes are assigned to a product on the phone; an inventory administrator confirms them in *Inventory >
+  Configuration > Additional Codes*. Supplier references of the vendor pricelist are recognised.
+- **Labels** for products, lots / serial numbers and locations, printed from the phone: Odoo draws the label from a template (size, 1 to 4
+  per row, QR / Code 128 / EAN-13, text lines, with a preview), the phone sends it to a ZPL printer on the warehouse network. Products
+  without a barcode can get an internal one. Templates and printers: *Inventory > Configuration > Mobile Labels*.
+  Japanese, Korean and Chinese use the Noto CJK fonts installed with Odoo; for Thai and other scripts install a font on the server
+  (e.g. `fonts-noto-core`).
 - Summary of open and ready transfers per type, pending counts, and management cards `stock_late_deliveries` and
   `stock_receipts_today`.
 
@@ -57,16 +69,22 @@ To upgrade after pulling a newer version: `odoo -d <database> -u mobile_stock --
 
 Step by step, from the modules to the phones: server configuration, rights, home screens per role, push notifications and an acceptance checklist. [Installation guide](https://mobiledoo.pages.dev/install/) ([PDF](https://mobiledoo.pages.dev/install/MobileDoo-00-Installation-Guide.pdf)), also in Vietnamese: [Hướng dẫn cài đặt](https://mobiledoo.pages.dev/install/vi/).
 
+### User guide
+
+How each person uses the app day to day, one chapter per role (employees, managers, salespeople, warehouse, drivers, field service, factory). For `mobile_stock`, read chapter **3.5 Warehouse keepers and staff**: [User guide](https://mobiledoo.pages.dev/guide/#s3-5) ([PDF](https://mobiledoo.pages.dev/guide/MobileDoo-User-Guide.pdf)), also in Vietnamese: [Hướng dẫn sử dụng](https://mobiledoo.pages.dev/guide/vi/) ([PDF](https://mobiledoo.pages.dev/guide/MobileDoo-Huong-dan-su-dung.pdf)).
+
 ### Video guides
 
-Short videos of the web and the mobile app, with English and Vietnamese subtitles, on the MobileDoo YouTube channel: [youtube.com/@Doo-tnq](https://www.youtube.com/@Doo-tnq).
+Short videos of the web and the mobile app, with English and Vietnamese subtitles, in the YouTube playlist [MobileDoo User guide](https://www.youtube.com/watch?v=KxSjWSjO9VM&list=PLKy9BYKGzR5w).
 
 ## Get the app
 
-![QR code of MobileDoo on the App Store](mobile_stock/static/description/app-store-qr.png)
+| Android | iPhone |
+|---|---|
+| ![QR code of MobileDoo on Google Play](mobile_stock/static/description/google-play-qr.png) | ![QR code of MobileDoo on the App Store](mobile_stock/static/description/app-store-qr.png) |
+| [MobileDoo on Google Play](https://play.google.com/store/apps/details?id=com.mobiledoo&hl=en) | [MobileDoo on the App Store](https://apps.apple.com/app/id6825443302) |
 
-- **iPhone**: [MobileDoo on the App Store](https://apps.apple.com/app/id6825443302) (or scan the code with the iPhone camera).
-- **Android**: coming soon on Google Play (in testing).
+Scan the code with the camera of the phone, or open the link.
 
 Open the app, scan the QR code of *Settings › Mobile* in Odoo (or type the server address) and sign in with your Odoo account.
 
@@ -83,6 +101,16 @@ Open the app, scan the QR code of *Settings › Mobile* in Odoo (or type the ser
 | `/stock/picking/set_lot` | `{"id", "move_id", "lot", "quantity"}` | Quantity of one lot / serial (`0` removes it) |
 | `/stock/lots` | `{"product_id", "location_id"?}` | Lots in stock, most stock first |
 | `/stock/count` | `{"product_id", "location_id"?, "quantity", "apply"?, "lot"?}` | `{applied, action, product, location, lot}` |
+| `/stock/count/shelf` | `{"location_id"}` | Stock lines exactly at a location, with the codes of each product |
+| `/stock/count/find` | `{"location_id", "code"}` | A code that is not on that list, with its stock on that shelf |
+| `/stock/count/save` | `{"location_id", "lines", "apply"?}` | `{saved, applied, changed, failed}`: each line on its own |
+| `/stock/receive/open` | `{"picking_id"}` | A receipt with its lines, its products and every code of them |
+| `/stock/receive/save` | `{"picking_id", "batch", "lines"}` | What was counted since the last time; the same `batch` counts once |
+| `/stock/receive/assign` | `{"picking_id", "code", "product_id", "quantity"}` | An unknown code gets its product: `{code, quantity, confirmed}` |
+| `/stock/label/options` | `{"model", "id"}` | Templates and printers for a product, lot or location; whether it has a code |
+| `/stock/label/preview` | `{"model", "id", "template_id", "printer_id"?}` | Picture of the label (PNG) |
+| `/stock/label/print` | `{"model", "id", "template_id", "printer_id", "copies"}` | ZPL and the printer's address: the phone sends it |
+| `/stock/label/create_code` | `{"product_id"}` | New internal EAN-13 of a product without a barcode |
 
 Transfer lists and buttons go through the record service `picking` (scopes `receipts`, `deliveries`, `internal`, domain on
 `stock.picking`). Change keys: `stock.summary` and the watched `stock.picking` record.
@@ -96,11 +124,14 @@ for the lot. The first lot entered on the phone replaces the lots Odoo had reser
 |---|---|
 | `view` | member of `stock.group_stock_user`: lookup, transfers |
 | `count` | same group: save counts |
+| `shelf` | same group: count a whole shelf |
+| `receive` | same group: hands-free receiving |
+| `label` | member of `stock.group_stock_user`: print labels |
 | `apply` | member of `stock.group_stock_manager`: apply a count immediately (also unlocks the management overview) |
 
 ## Security
 
-No groups or ACLs of its own. Everything runs as the signed-in user, so stock rules, multi-company and warehouse restrictions of Odoo
+No groups of its own. Label templates and printers: read by inventory users, managed by inventory administrators. Everything else runs as the signed-in user, so stock rules, multi-company and warehouse restrictions of Odoo
 apply to lookups, transfers and counts. Counts by non-managers only create inventory-mode quants awaiting approval.
 
 ## Extending
