@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mobile_label_template_list" model="ir.ui.view">
+        <field name="name">mobile.label.template.list</field>
+        <field name="model">mobile.label.template</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="kind"/>
+                <field name="width"/>
+                <field name="height"/>
+                <field name="code_type"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+            </list>
+        </field>
+    </record>
+    <record id="mobile_label_template_form" model="ir.ui.view">
+        <field name="name">mobile.label.template.form</field>
+        <field name="model">mobile.label.template</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Product 50 × 30"/></h1>
+                    </div>
+                    <group>
+                        <group string="Label">
+                            <field name="kind"/>
+                            <field name="width"/>
+                            <field name="height"/>
+                            <field name="columns"/>
+                            <field name="column_gap" invisible="columns &lt; 2"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group string="Preview">
+                            <field name="preview" widget="image" nolabel="1" colspan="2" class="border" options="{'size': [320, 0]}" invisible="preview_error"/>
+                            <field name="preview_error" nolabel="1" colspan="2" class="text-danger" invisible="not preview_error"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Code">
+                            <field name="code_type"/>
+                            <field name="layout" invisible="code_type == 'barcode'"/>
+                        </group>
+                        <group string="Printed on the label">
+                            <field name="text_size"/>
+                            <field name="show_name"/>
+                            <field name="show_reference" invisible="kind == 'location'"/>
+                            <field name="show_price" invisible="kind == 'location'"/>
+                            <field name="show_uom" invisible="kind == 'location'"/>
+                            <field name="show_expiry" invisible="kind != 'lot'"/>
+                            <field name="show_company"/>
+                            <field name="note"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="mobile_label_template_action" model="ir.actions.act_window">
+        <field name="name">Label Templates</field>
+        <field name="res_model">mobile.label.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="mobile_label_printer_list" model="ir.ui.view">
+        <field name="name">mobile.label.printer.list</field>
+        <field name="model">mobile.label.printer</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="host"/>
+                <field name="port"/>
+                <field name="dpi"/>
+                <field name="warehouse_id" options="{'no_create': True}"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+    <record id="mobile_label_printer_action" model="ir.actions.act_window">
+        <field name="name">Label Printers</field>
+        <field name="res_model">mobile.label.printer</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a label printer</p>
+            <p>A printer that understands ZPL, connected to the warehouse network. The phone sends the labels to it directly,
+            so the phone must be on that network too.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_mobile_label" name="Mobile Labels" parent="stock.menu_stock_config_settings" sequence="90"
+              groups="stock.group_stock_manager"/>
+    <menuitem id="menu_mobile_label_template" parent="menu_mobile_label" action="mobile_label_template_action" sequence="1"/>
+    <menuitem id="menu_mobile_label_printer" parent="menu_mobile_label" action="mobile_label_printer_action" sequence="2"/>
+</odoo>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="rule_label_template_company" model="ir.rule">
+        <field name="name">Label templates: allowed companies</field>
+        <field name="model_id" ref="model_mobile_label_template"/>
+        <field name="domain_force">['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_label_printer_company" model="ir.rule">
+        <field name="name">Label printers: allowed companies</field>
+        <field name="model_id" ref="model_mobile_label_printer"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_product_code_company" model="ir.rule">
+        <field name="name">Additional product codes: allowed companies</field>
+        <field name="model_id" ref="model_mobile_product_code"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>
