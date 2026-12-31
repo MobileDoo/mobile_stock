@@ -23,6 +23,12 @@ class MobileApi(models.AbstractModel):
             'view': True,
             # Count: the quantities wait in Inventory > Physical Inventory until applied.
             'count': True,
+            # Count a whole shelf on the phone (/stock/count/shelf); older versions of this module do not say it.
+            'shelf': True,
+            # Receive with the phone on a stand (/stock/receive/open).
+            'receive': True,
+            # Print labels: products, lots, locations.
+            'label': True,
             # Apply counts right away (stock moves): inventory administrators, as on the web.
             'apply': user.has_group('stock.group_stock_manager'),
         }

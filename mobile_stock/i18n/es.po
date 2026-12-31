@@ -6,11 +6,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
+"Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
-"Language: es_ES\n"
 
 #. module: mobile_stock
 #. odoo-python
@@ -43,3 +43,781 @@ msgstr "Sin existencias, llegan %(qty)s %(uom)s"
 #: code:addons/mobile_stock/models/mobile_form_spec.py:0
 msgid "Out of stock"
 msgstr "Sin existencias"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s cannot be printed as a barcode: choose a QR code."
+msgstr "%s no se puede imprimir como código de barras: elija un código QR."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s has no barcode yet: ask the warehouse manager to give it one."
+msgstr ""
+"%s aún no tiene código de barras: pídalo al responsable de inventario."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Exp. %s"
+msgstr "Cad. %s"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_printer_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_printer
+msgid "Label Printers"
+msgstr "Impresoras de etiquetas"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_template_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_template
+msgid "Label Templates"
+msgstr "Plantillas de etiquetas"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_location
+msgid "Location 50 × 30"
+msgstr "Ubicación 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_lot
+msgid "Lot / serial number 50 × 30"
+msgstr "Lote / número de serie 50 × 30"
+
+#. module: mobile_stock
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label
+msgid "Mobile Labels"
+msgstr "Etiquetas móviles"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "No free internal barcode for %s: enter one in Odoo."
+msgstr "No hay código interno libre para %s: introduzca uno en Odoo."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Print 1 to %s labels at a time."
+msgstr "Imprima de 1 a %s etiquetas cada vez."
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product
+msgid "Product 50 × 30"
+msgstr "Producto 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product_price
+msgid "Product with price 50 × 30"
+msgstr "Producto con precio 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The label is too small for the code %s: choose a QR code or a larger label."
+msgstr ""
+"La etiqueta es demasiado pequeña para el código %s: elija un código QR o una"
+" etiqueta mayor."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The text does not fit on the label: print less or choose a larger label."
+msgstr ""
+"El texto no cabe en la etiqueta: imprima menos o elija una etiqueta mayor."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label printer does not exist anymore."
+msgstr "Esta impresora de etiquetas ya no existe."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label template does not exist anymore."
+msgstr "Esta plantilla de etiqueta ya no existe."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This record does not exist anymore."
+msgstr "Este registro ya no existe."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a product."
+msgstr "%s no es un producto."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a storable product: its stock is not counted."
+msgstr "%s no es un producto almacenable: sus existencias no se cuentan."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not in %s."
+msgstr "%s no está en %s."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Choose a product and a stock location."
+msgstr "Elija un producto y una ubicación de existencias."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Deliveries"
+msgstr "Entregas"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory"
+msgstr "Inventario"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory count"
+msgstr "Recuento de inventario"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_api
+msgid "Mobile API"
+msgstr "Mobile API"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_stock_service
+msgid "Mobile Inventory Service"
+msgstr "Servicio móvil de inventario"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_picking_service
+msgid "Mobile Transfer Service"
+msgstr "Servicio móvil de traslados"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Nothing was scanned."
+msgstr "No se escaneó nada."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Only inventory administrators can apply counts."
+msgstr "Solo los administradores de inventario pueden aplicar los recuentos."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_shelf_count.py:0
+#, python-format
+msgid "Odoo could not update the stock of this line: apply it in Odoo."
+msgstr ""
+"Odoo no pudo actualizar las existencias de esta línea: aplíquela en Odoo."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Product lookup"
+msgstr "Consulta de productos"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Receipts"
+msgstr "Recepciones"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Scan a barcode"
+msgstr "Escanear un código de barras"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "The quantity cannot be negative."
+msgstr "La cantidad no puede ser negativa."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This line is not on the transfer."
+msgstr "Esta línea no está en el traslado."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer cannot be changed anymore."
+msgstr "Este traslado ya no se puede modificar."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer does not exist anymore."
+msgstr "Este traslado ya no existe."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or choose the lot."
+msgstr ""
+"%s tiene seguimiento por lote / número de serie: escanee o elija el lote."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not tracked by lot / serial number."
+msgstr "%s no tiene seguimiento por lote / número de serie."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Enter the lot / serial number."
+msgstr "Introduzca el lote / número de serie."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by serial number: one unit per serial number."
+msgstr ""
+"%s tiene seguimiento por número de serie: una unidad por número de serie."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Lot %(lot)s of %(product)s is not in stock."
+msgstr "El lote %(lot)s de %(product)s no está en existencias."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Serial number %s is already on this transfer."
+msgstr "El número de serie %s ya está en este traslado."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This product does not exist anymore."
+msgstr "Este producto ya no existe."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or enter the lot."
+msgstr ""
+"%s tiene seguimiento por lote / número de serie: escanee o introduzca el "
+"lote."
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__203
+msgid "203 dpi"
+msgstr "203 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__300
+msgid "300 dpi"
+msgstr "300 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__layout
+msgid "A barcode is always above the text."
+msgstr "Un código de barras siempre va encima del texto."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A label is 20 to 110 mm wide and 10 to 150 mm high."
+msgstr "Una etiqueta mide de 20 a 110 mm de ancho y de 10 a 150 mm de alto."
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid ""
+"A printer that understands ZPL, connected to the warehouse network. The phone sends the labels to it directly,\n"
+"            so the phone must be on that network too."
+msgstr ""
+"Una impresora que entienda ZPL, conectada a la red del almacén. El teléfono "
+"le envía las etiquetas directamente, por lo que también debe estar en esa "
+"red."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A row has 1 to 4 labels, at most 20 mm apart."
+msgstr "Una fila tiene de 1 a 4 etiquetas, separadas 20 mm como máximo."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__active
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid "Add a label printer"
+msgstr "Añadir una impresora de etiquetas"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__host
+msgid "Address of the printer in the warehouse network, e.g. 192.168.1.50."
+msgstr ""
+"Dirección de la impresora en la red del almacén, p. ej., 192.168.1.50."
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Archived"
+msgstr "Archivado"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__barcode
+msgid "Barcode"
+msgstr "Código de barras"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__code_type
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Code"
+msgstr "Tipo de código"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__top
+msgid "Code above, text below"
+msgstr "Código arriba, texto abajo"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__left
+msgid "Code on the left, text on the right"
+msgstr "Código a la izquierda, texto a la derecha"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__company_id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_company
+msgid "Company name"
+msgstr "Nombre de la empresa"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__display_name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__company_id
+msgid "Empty: every company."
+msgstr "Vacío: todas las empresas."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Expiration date"
+msgstr "Fecha de caducidad"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__note
+msgid "Fixed text"
+msgstr "Texto fijo"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__column_gap
+msgid "Gap between them (mm)"
+msgstr "Separación entre ellas (mm)"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"Give the IP address of the printer in your own network, e.g. 192.168.1.50."
+msgstr ""
+"Indique la dirección IP de la impresora en su propia red, p. ej., "
+"192.168.1.50."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__height
+msgid "Height (mm)"
+msgstr "Alto (mm)"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__host
+msgid "IP address"
+msgstr "Dirección IP"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_reference
+msgid "Internal reference"
+msgstr "Referencia interna"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Label"
+msgstr "Etiqueta"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_printer
+msgid "Label Printer"
+msgstr "Impresora de etiquetas"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_template
+msgid "Label Template"
+msgstr "Plantilla de etiqueta"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__kind
+msgid "Label for"
+msgstr "Etiqueta para"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Label printers listen on port 9100 (9100 to 9109, or 6101)."
+msgstr ""
+"Las impresoras de etiquetas usan el puerto 9100 (de 9100 a 9109, o 6101)."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__columns
+msgid "Labels per row"
+msgstr "Etiquetas por fila"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__large
+msgid "Large"
+msgstr "Grande"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__layout
+msgid "Layout"
+msgstr "Diseño"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__lot
+msgid "Lot / serial number"
+msgstr "Lote / número de serie"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Lots, when Odoo follows expiration dates."
+msgstr "Solo para lotes, cuando Odoo controla las fechas de caducidad."
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__medium
+msgid "Medium"
+msgstr "Mediano"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_service
+msgid "Mobile Label Service"
+msgstr "Servicio móvil de etiquetas"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__port
+msgid "Port"
+msgstr "Puerto"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Preview"
+msgstr "Vista previa"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview_error
+msgid "Preview Error"
+msgstr "Error de la vista previa"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Printed on the label"
+msgstr "Impreso en la etiqueta"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__product
+msgid "Product"
+msgstr "Producto"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_name
+msgid "Product / location name"
+msgstr "Nombre del producto / ubicación"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__qr
+msgid "QR code"
+msgstr "Código QR"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__dpi
+msgid "Resolution"
+msgstr "Resolución"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__columns
+msgid "Rolls with 2 or 3 labels side by side."
+msgstr "Para rollos con 2 o 3 etiquetas una al lado de otra."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_price
+msgid "Sales price"
+msgstr "Precio de venta"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Sample product 500 ml"
+msgstr "Producto de ejemplo 500 ml"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__sequence
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Shelf A-01"
+msgstr "Estante A-01"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__small
+msgid "Small"
+msgstr "Pequeño"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__location
+msgid "Stock location"
+msgstr "Ubicación de existencias"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__text_size
+msgid "Text Size"
+msgstr "Tamaño del texto"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Unit"
+msgstr "Unidad"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_uom
+msgid "Unit of measure"
+msgstr "Unidad de medida"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Warehouse"
+msgstr "Almacén"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Where it stands, shown in the app."
+msgstr "Dónde se encuentra; se muestra en la aplicación."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__width
+msgid "Width (mm)"
+msgstr "Ancho (mm)"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "e.g. Product 50 × 30"
+msgstr "p. ej., Producto 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"“%s” cannot be printed: the Odoo server has no font for these letters. "
+"Install one on the server, e.g. the package fonts-noto-core."
+msgstr ""
+"No se puede imprimir «%s»: el servidor de Odoo no tiene una fuente para "
+"estos caracteres. Instale una en el servidor, p. ej., el paquete fonts-noto-"
+"core."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%(code)s already is a code of %(product)s."
+msgstr "%(code)s ya es un código de %(product)s."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%s is not a receipt."
+msgstr "%s no es una recepción."
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__quantity
+msgid "24 for the code of a box of 24."
+msgstr "24 para el código de una caja de 24."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "A code stands for at least one unit."
+msgstr "Un código representa al menos una unidad."
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_product_code_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_product_code
+msgid "Additional Codes"
+msgstr "Códigos adicionales"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_product_code
+msgid "Additional Product Code"
+msgstr "Código de producto adicional"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_list
+msgid "Assigned by"
+msgstr "Asignado por"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__picking_id
+msgid "Assigned on"
+msgstr "Asignado en"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__batch
+msgid "Batch"
+msgstr "Envío"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid ""
+"Codes of suppliers that are not the barcode of the product. Clerks assign them on the phone while receiving;\n"
+"            confirm them here and the app knows them on every transfer."
+msgstr ""
+"Códigos de proveedores que no son el código de barras del producto. El "
+"personal los asigna en el teléfono al recibir; confírmelos aquí y la "
+"aplicación los reconocerá en todas las transferencias."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__confirmed
+msgid "Confirmed"
+msgstr "Confirmado"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__failed
+msgid "Failed"
+msgstr "Fallidos"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid "No additional codes yet"
+msgstr "Aún no hay códigos adicionales"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__confirmed
+msgid ""
+"Not confirmed: assigned by a clerk, used on that receipt only. Confirmed: "
+"known everywhere in the app."
+msgstr ""
+"Sin confirmar: asignado por un empleado, válido solo en esa recepción. "
+"Confirmado: reconocido en toda la aplicación."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__picking_id
+msgid "Picking"
+msgstr "Transferencia"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_receive_batch
+msgid "Received Batch of Counts"
+msgstr "Envío de cantidades recibido"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__partner_id
+msgid "Supplier"
+msgstr "Proveedor"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "This product is not on the receipt."
+msgstr "Este producto no está en la recepción."
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_search
+msgid "To confirm"
+msgstr "Por confirmar"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__quantity
+msgid "Units per scan"
+msgstr "Unidades por escaneo"

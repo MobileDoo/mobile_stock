@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_label_template_user,label template user,model_mobile_label_template,stock.group_stock_user,1,0,0,0
+access_label_template_manager,label template manager,model_mobile_label_template,stock.group_stock_manager,1,1,1,1
+access_label_printer_user,label printer user,model_mobile_label_printer,stock.group_stock_user,1,0,0,0
+access_label_printer_manager,label printer manager,model_mobile_label_printer,stock.group_stock_manager,1,1,1,1
+access_product_code_user,product code user,model_mobile_product_code,stock.group_stock_user,1,0,0,0
+access_product_code_manager,product code manager,model_mobile_product_code,stock.group_stock_manager,1,1,1,1
+access_receive_batch_system,received batch system,model_mobile_receive_batch,base.group_system,1,0,0,0

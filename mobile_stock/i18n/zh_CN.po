@@ -6,11 +6,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
-"Language: zh_CN\n"
 
 #. module: mobile_stock
 #. odoo-python
@@ -43,3 +43,757 @@ msgstr "缺货，即将到货 %(qty)s %(uom)s"
 #: code:addons/mobile_stock/models/mobile_form_spec.py:0
 msgid "Out of stock"
 msgstr "缺货"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s cannot be printed as a barcode: choose a QR code."
+msgstr "%s 无法打印为条码：请选择二维码。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s has no barcode yet: ask the warehouse manager to give it one."
+msgstr "%s 还没有条码：请让库存管理员设置。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Exp. %s"
+msgstr "有效期 %s"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_printer_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_printer
+msgid "Label Printers"
+msgstr "标签打印机"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_template_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_template
+msgid "Label Templates"
+msgstr "标签模板"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_location
+msgid "Location 50 × 30"
+msgstr "库位 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_lot
+msgid "Lot / serial number 50 × 30"
+msgstr "批次 / 序列号 50 × 30"
+
+#. module: mobile_stock
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label
+msgid "Mobile Labels"
+msgstr "移动标签"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "No free internal barcode for %s: enter one in Odoo."
+msgstr "没有可用于 %s 的内部条码：请在 Odoo 中输入。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Print 1 to %s labels at a time."
+msgstr "每次可打印 1 至 %s 张标签。"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product
+msgid "Product 50 × 30"
+msgstr "产品 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product_price
+msgid "Product with price 50 × 30"
+msgstr "带价格的产品 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The label is too small for the code %s: choose a QR code or a larger label."
+msgstr "标签太小，放不下代码 %s：请选择二维码或更大的标签。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The text does not fit on the label: print less or choose a larger label."
+msgstr "文字放不进标签：请减少打印内容或选择更大的标签。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label printer does not exist anymore."
+msgstr "此标签打印机已不存在。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label template does not exist anymore."
+msgstr "此标签模板已不存在。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This record does not exist anymore."
+msgstr "此记录已不存在。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a product."
+msgstr "%s 不是产品。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a storable product: its stock is not counted."
+msgstr "%s 不是可库存产品：不盘点其库存。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not in %s."
+msgstr "%s 不在 %s 中。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Choose a product and a stock location."
+msgstr "请选择产品和库存位置。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Deliveries"
+msgstr "交货"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory"
+msgstr "库存"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory count"
+msgstr "库存盘点"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_api
+msgid "Mobile API"
+msgstr "Mobile API"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_stock_service
+msgid "Mobile Inventory Service"
+msgstr "移动库存服务"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_picking_service
+msgid "Mobile Transfer Service"
+msgstr "移动调拨服务"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Nothing was scanned."
+msgstr "未扫描任何内容。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Only inventory administrators can apply counts."
+msgstr "只有库存管理员才能应用盘点结果。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_shelf_count.py:0
+#, python-format
+msgid "Odoo could not update the stock of this line: apply it in Odoo."
+msgstr "Odoo 无法更新此明细的库存：请在 Odoo 中应用。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Product lookup"
+msgstr "产品查询"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Receipts"
+msgstr "收货"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Scan a barcode"
+msgstr "扫描条码"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "The quantity cannot be negative."
+msgstr "数量不能为负数。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This line is not on the transfer."
+msgstr "此明细不在该调拨单中。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer cannot be changed anymore."
+msgstr "此调拨单已无法修改。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer does not exist anymore."
+msgstr "此调拨单已不存在。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or choose the lot."
+msgstr "%s 按批次/序列号追踪：请扫描或选择批次。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not tracked by lot / serial number."
+msgstr "%s 未按批次/序列号追踪。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Enter the lot / serial number."
+msgstr "请输入批次/序列号。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by serial number: one unit per serial number."
+msgstr "%s 按序列号追踪：每个序列号对应一个单位。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Lot %(lot)s of %(product)s is not in stock."
+msgstr "%(product)s 的批次 %(lot)s 没有库存。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Serial number %s is already on this transfer."
+msgstr "序列号 %s 已在此调拨单中。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This product does not exist anymore."
+msgstr "此产品已不存在。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or enter the lot."
+msgstr "%s 按批次/序列号追踪：请扫描或输入批次。"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__203
+msgid "203 dpi"
+msgstr "203 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__300
+msgid "300 dpi"
+msgstr "300 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__layout
+msgid "A barcode is always above the text."
+msgstr "条码始终位于文字上方。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A label is 20 to 110 mm wide and 10 to 150 mm high."
+msgstr "标签宽 20 至 110 毫米，高 10 至 150 毫米。"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid ""
+"A printer that understands ZPL, connected to the warehouse network. The phone sends the labels to it directly,\n"
+"            so the phone must be on that network too."
+msgstr "支持 ZPL 并连接到仓库网络的打印机。手机直接将标签发送给打印机，因此手机也必须在该网络中。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A row has 1 to 4 labels, at most 20 mm apart."
+msgstr "每行 1 至 4 张标签，间距最多 20 毫米。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__active
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__active
+msgid "Active"
+msgstr "启用"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid "Add a label printer"
+msgstr "添加标签打印机"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__host
+msgid "Address of the printer in the warehouse network, e.g. 192.168.1.50."
+msgstr "打印机在仓库网络中的地址，例如 192.168.1.50。"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Archived"
+msgstr "已归档"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__barcode
+msgid "Barcode"
+msgstr "条码"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__code_type
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Code"
+msgstr "码类型"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__top
+msgid "Code above, text below"
+msgstr "码在上，文字在下"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__left
+msgid "Code on the left, text on the right"
+msgstr "码在左，文字在右"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__company_id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_company
+msgid "Company name"
+msgstr "公司名称"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_date
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__display_name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__company_id
+msgid "Empty: every company."
+msgstr "留空：所有公司。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Expiration date"
+msgstr "到期日期"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__note
+msgid "Fixed text"
+msgstr "固定文字"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__column_gap
+msgid "Gap between them (mm)"
+msgstr "标签间距（毫米）"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"Give the IP address of the printer in your own network, e.g. 192.168.1.50."
+msgstr "请填写打印机在您内部网络中的 IP 地址，例如 192.168.1.50。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__height
+msgid "Height (mm)"
+msgstr "高度（毫米）"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__host
+msgid "IP address"
+msgstr "IP 地址"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_reference
+msgid "Internal reference"
+msgstr "内部参考"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Label"
+msgstr "标签"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_printer
+msgid "Label Printer"
+msgstr "标签打印机"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_template
+msgid "Label Template"
+msgstr "标签模板"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__kind
+msgid "Label for"
+msgstr "标签用于"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Label printers listen on port 9100 (9100 to 9109, or 6101)."
+msgstr "标签打印机使用端口 9100（9100 至 9109，或 6101）。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__columns
+msgid "Labels per row"
+msgstr "每行标签数"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__large
+msgid "Large"
+msgstr "大"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_date
+msgid "Last Updated on"
+msgstr "最后更新日期"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__layout
+msgid "Layout"
+msgstr "布局"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__lot
+msgid "Lot / serial number"
+msgstr "批次/序列号"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Lots, when Odoo follows expiration dates."
+msgstr "仅用于批次，且 Odoo 已启用到期日期管理。"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__medium
+msgid "Medium"
+msgstr "中"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_service
+msgid "Mobile Label Service"
+msgstr "移动标签服务"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__name
+msgid "Name"
+msgstr "名称"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__port
+msgid "Port"
+msgstr "端口"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Preview"
+msgstr "预览"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview_error
+msgid "Preview Error"
+msgstr "预览错误"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Printed on the label"
+msgstr "打印在标签上"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__product
+msgid "Product"
+msgstr "产品"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_name
+msgid "Product / location name"
+msgstr "产品/位置名称"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__qr
+msgid "QR code"
+msgstr "二维码"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__dpi
+msgid "Resolution"
+msgstr "分辨率"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__columns
+msgid "Rolls with 2 or 3 labels side by side."
+msgstr "适用于并排 2 或 3 张标签的卷纸。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_price
+msgid "Sales price"
+msgstr "销售价格"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Sample product 500 ml"
+msgstr "示例产品 500 毫升"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__sequence
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__sequence
+msgid "Sequence"
+msgstr "序列"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Shelf A-01"
+msgstr "货架 A-01"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__small
+msgid "Small"
+msgstr "小"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__location
+msgid "Stock location"
+msgstr "库存位置"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__text_size
+msgid "Text Size"
+msgstr "文字大小"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Unit"
+msgstr "件"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_uom
+msgid "Unit of measure"
+msgstr "计量单位"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Warehouse"
+msgstr "仓库"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Where it stands, shown in the app."
+msgstr "打印机所在仓库，显示在应用中。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__width
+msgid "Width (mm)"
+msgstr "宽度（毫米）"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "e.g. Product 50 × 30"
+msgstr "例如：产品 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"“%s” cannot be printed: the Odoo server has no font for these letters. "
+"Install one on the server, e.g. the package fonts-noto-core."
+msgstr "无法打印“%s”：Odoo 服务器没有这些文字的字体。请在服务器上安装字体，例如软件包 fonts-noto-core。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%(code)s already is a code of %(product)s."
+msgstr "%(code)s 已是 %(product)s 的条码。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%s is not a receipt."
+msgstr "%s 不是收货单。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__quantity
+msgid "24 for the code of a box of 24."
+msgstr "24 件装箱子的条码填 24。"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "A code stands for at least one unit."
+msgstr "一个条码至少代表一个单位。"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_product_code_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_product_code
+msgid "Additional Codes"
+msgstr "附加条码"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_product_code
+msgid "Additional Product Code"
+msgstr "产品附加条码"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_list
+msgid "Assigned by"
+msgstr "分配人"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__picking_id
+msgid "Assigned on"
+msgstr "分配于"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__batch
+msgid "Batch"
+msgstr "发送批次"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid ""
+"Codes of suppliers that are not the barcode of the product. Clerks assign them on the phone while receiving;\n"
+"            confirm them here and the app knows them on every transfer."
+msgstr "供应商的条码，与产品条码不同。仓管员收货时在手机上分配；在此确认后，应用可在所有调拨中识别。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__confirmed
+msgid "Confirmed"
+msgstr "已确认"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__failed
+msgid "Failed"
+msgstr "失败"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid "No additional codes yet"
+msgstr "还没有附加条码"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__confirmed
+msgid ""
+"Not confirmed: assigned by a clerk, used on that receipt only. Confirmed: "
+"known everywhere in the app."
+msgstr "未确认：由仓管员分配，仅用于该收货单。已确认：应用各处均可识别。"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__picking_id
+msgid "Picking"
+msgstr "调拨"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_receive_batch
+msgid "Received Batch of Counts"
+msgstr "已收到的计数批次"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__partner_id
+msgid "Supplier"
+msgstr "供应商"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "This product is not on the receipt."
+msgstr "此产品不在收货单中。"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_search
+msgid "To confirm"
+msgstr "待确认"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__quantity
+msgid "Units per scan"
+msgstr "每次扫描的数量"

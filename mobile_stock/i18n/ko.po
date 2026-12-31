@@ -6,11 +6,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
+"Language: ko_KR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
-"Language: ko_KR\n"
 
 #. module: mobile_stock
 #. odoo-python
@@ -43,3 +43,761 @@ msgstr "품절, %(qty)s %(uom)s 입고 예정"
 #: code:addons/mobile_stock/models/mobile_form_spec.py:0
 msgid "Out of stock"
 msgstr "품절"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s cannot be printed as a barcode: choose a QR code."
+msgstr "%s은(는) 바코드로 인쇄할 수 없습니다. QR 코드를 선택하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "%s has no barcode yet: ask the warehouse manager to give it one."
+msgstr "%s에 아직 바코드가 없습니다. 재고 관리자에게 요청하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Exp. %s"
+msgstr "유효기한 %s"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_printer_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_printer
+msgid "Label Printers"
+msgstr "라벨 프린터"
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_label_template_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label_template
+msgid "Label Templates"
+msgstr "라벨 서식"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_location
+msgid "Location 50 × 30"
+msgstr "위치 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_lot
+msgid "Lot / serial number 50 × 30"
+msgstr "로트 / 일련번호 50 × 30"
+
+#. module: mobile_stock
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_label
+msgid "Mobile Labels"
+msgstr "모바일 라벨"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "No free internal barcode for %s: enter one in Odoo."
+msgstr "%s에 쓸 수 있는 내부 바코드가 없습니다. Odoo에서 입력하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Print 1 to %s labels at a time."
+msgstr "한 번에 1~%s장까지 인쇄할 수 있습니다."
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product
+msgid "Product 50 × 30"
+msgstr "제품 50 × 30"
+
+#. module: mobile_stock
+#: model:mobile.label.template,name:mobile_stock.label_product_price
+msgid "Product with price 50 × 30"
+msgstr "제품(가격 포함) 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The label is too small for the code %s: choose a QR code or a larger label."
+msgstr "코드 %s에 비해 라벨이 너무 작습니다. QR 코드나 더 큰 라벨을 선택하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"The text does not fit on the label: print less or choose a larger label."
+msgstr "글자가 라벨에 들어가지 않습니다. 인쇄 항목을 줄이거나 더 큰 라벨을 선택하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label printer does not exist anymore."
+msgstr "이 라벨 프린터는 더 이상 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This label template does not exist anymore."
+msgstr "이 라벨 서식은 더 이상 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "This record does not exist anymore."
+msgstr "이 기록은 더 이상 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a product."
+msgstr "%s은(는) 제품이 아닙니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not a storable product: its stock is not counted."
+msgstr "%s은(는) 재고 관리 제품이 아니므로 재고를 실사하지 않습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not in %s."
+msgstr "%s은(는) %s에 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Choose a product and a stock location."
+msgstr "제품과 재고 위치를 선택하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Deliveries"
+msgstr "배송"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory"
+msgstr "재고"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Inventory count"
+msgstr "재고 실사"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_api
+msgid "Mobile API"
+msgstr "Mobile API"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_stock_service
+msgid "Mobile Inventory Service"
+msgstr "모바일 재고 서비스"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_picking_service
+msgid "Mobile Transfer Service"
+msgstr "모바일 이동 서비스"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Nothing was scanned."
+msgstr "스캔된 항목이 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Only inventory administrators can apply counts."
+msgstr "재고 관리자만 실사 결과를 적용할 수 있습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_shelf_count.py:0
+#, python-format
+msgid "Odoo could not update the stock of this line: apply it in Odoo."
+msgstr "이 항목의 재고를 업데이트하지 못했습니다. Odoo에서 적용하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Product lookup"
+msgstr "제품 조회"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Receipts"
+msgstr "입고"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_api.py:0
+#, python-format
+msgid "Scan a barcode"
+msgstr "바코드 스캔"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "The quantity cannot be negative."
+msgstr "수량은 음수일 수 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This line is not on the transfer."
+msgstr "이 항목은 이동 전표에 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer cannot be changed anymore."
+msgstr "이 이동 전표는 더 이상 변경할 수 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This transfer does not exist anymore."
+msgstr "이 이동 전표는 더 이상 존재하지 않습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or choose the lot."
+msgstr "%s은(는) 로트/일련번호로 추적됩니다. 로트를 스캔하거나 선택하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is not tracked by lot / serial number."
+msgstr "%s은(는) 로트/일련번호로 추적되지 않습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Enter the lot / serial number."
+msgstr "로트/일련번호를 입력하세요."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by serial number: one unit per serial number."
+msgstr "%s은(는) 일련번호로 추적됩니다. 일련번호당 1개입니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Lot %(lot)s of %(product)s is not in stock."
+msgstr "%(product)s의 로트 %(lot)s이(가) 재고에 없습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "Serial number %s is already on this transfer."
+msgstr "일련번호 %s은(는) 이미 이 이동 전표에 있습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "This product does not exist anymore."
+msgstr "이 제품은 더 이상 존재하지 않습니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_stock_service.py:0
+#, python-format
+msgid "%s is tracked by lot / serial number: scan or enter the lot."
+msgstr "%s은(는) 로트/일련번호로 추적됩니다. 로트를 스캔하거나 입력하세요."
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__203
+msgid "203 dpi"
+msgstr "203 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_printer__dpi__300
+msgid "300 dpi"
+msgstr "300 dpi"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__layout
+msgid "A barcode is always above the text."
+msgstr "바코드는 항상 텍스트 위에 놓입니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A label is 20 to 110 mm wide and 10 to 150 mm high."
+msgstr "라벨의 너비는 20~110 mm, 높이는 10~150 mm입니다."
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid ""
+"A printer that understands ZPL, connected to the warehouse network. The phone sends the labels to it directly,\n"
+"            so the phone must be on that network too."
+msgstr ""
+"ZPL을 지원하고 창고 네트워크에 연결된 프린터입니다. 휴대폰이 라벨을 프린터로 직접 보내므로 휴대폰도 같은 네트워크에 있어야 합니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "A row has 1 to 4 labels, at most 20 mm apart."
+msgstr "한 줄에 라벨 1~4장, 간격은 최대 20 mm입니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__active
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__active
+msgid "Active"
+msgstr "활성"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_label_printer_action
+msgid "Add a label printer"
+msgstr "라벨 프린터 추가"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__host
+msgid "Address of the printer in the warehouse network, e.g. 192.168.1.50."
+msgstr "창고 네트워크에서 프린터의 주소입니다(예: 192.168.1.50)."
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Archived"
+msgstr "보관됨"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__barcode
+msgid "Barcode"
+msgstr "바코드"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__code_type
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Code"
+msgstr "코드 유형"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__top
+msgid "Code above, text below"
+msgstr "위에 코드, 아래에 텍스트"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__layout__left
+msgid "Code on the left, text on the right"
+msgstr "왼쪽에 코드, 오른쪽에 텍스트"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__company_id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__company_id
+msgid "Company"
+msgstr "회사"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_company
+msgid "Company name"
+msgstr "회사명"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_uid
+msgid "Created by"
+msgstr "작성자"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__create_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__create_date
+msgid "Created on"
+msgstr "작성일자"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__display_name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__company_id
+msgid "Empty: every company."
+msgstr "비워 두면 모든 회사에 적용됩니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Expiration date"
+msgstr "유통기한"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__note
+msgid "Fixed text"
+msgstr "고정 문구"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__column_gap
+msgid "Gap between them (mm)"
+msgstr "라벨 간격 (mm)"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"Give the IP address of the printer in your own network, e.g. 192.168.1.50."
+msgstr "내부 네트워크에 있는 프린터의 IP 주소를 입력하세요(예: 192.168.1.50)."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__height
+msgid "Height (mm)"
+msgstr "높이 (mm)"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__id
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__host
+msgid "IP address"
+msgstr "IP 주소"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_reference
+msgid "Internal reference"
+msgstr "내부 참조"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Label"
+msgstr "라벨"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_printer
+msgid "Label Printer"
+msgstr "라벨 프린터"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_template
+msgid "Label Template"
+msgstr "라벨 템플릿"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__kind
+msgid "Label for"
+msgstr "라벨 대상"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Label printers listen on port 9100 (9100 to 9109, or 6101)."
+msgstr "라벨 프린터는 포트 9100을 사용합니다(9100~9109 또는 6101)."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__columns
+msgid "Labels per row"
+msgstr "줄당 라벨 수"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__large
+msgid "Large"
+msgstr "크게"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_uid
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_uid
+msgid "Last Updated by"
+msgstr "최근 갱신한 사람"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__write_date
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__write_date
+msgid "Last Updated on"
+msgstr "최근 갱신 일자"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__layout
+msgid "Layout"
+msgstr "레이아웃"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__lot
+msgid "Lot / serial number"
+msgstr "로트/일련번호"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__show_expiry
+msgid "Lots, when Odoo follows expiration dates."
+msgstr "로트에만 해당하며, Odoo에서 유통기한을 관리하는 경우입니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__medium
+msgid "Medium"
+msgstr "보통"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_label_service
+msgid "Mobile Label Service"
+msgstr "모바일 라벨 서비스"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__name
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__name
+msgid "Name"
+msgstr "이름"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__port
+msgid "Port"
+msgstr "포트"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Preview"
+msgstr "미리보기"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__preview_error
+msgid "Preview Error"
+msgstr "미리보기 오류"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "Printed on the label"
+msgstr "라벨에 인쇄할 항목"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__product
+msgid "Product"
+msgstr "제품"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_name
+msgid "Product / location name"
+msgstr "제품/위치 이름"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__code_type__qr
+msgid "QR code"
+msgstr "QR 코드"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__dpi
+msgid "Resolution"
+msgstr "해상도"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_template__columns
+msgid "Rolls with 2 or 3 labels side by side."
+msgstr "라벨 2~3장이 나란히 있는 롤에 사용합니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_price
+msgid "Sales price"
+msgstr "판매 가격"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Sample product 500 ml"
+msgstr "샘플 제품 500 ml"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__sequence
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__sequence
+msgid "Sequence"
+msgstr "순서"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Shelf A-01"
+msgstr "선반 A-01"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__text_size__small
+msgid "Small"
+msgstr "작게"
+
+#. module: mobile_stock
+#: model:ir.model.fields.selection,name:mobile_stock.selection__mobile_label_template__kind__location
+msgid "Stock location"
+msgstr "재고 위치"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__text_size
+msgid "Text Size"
+msgstr "글자 크기"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid "Unit"
+msgstr "개"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__show_uom
+msgid "Unit of measure"
+msgstr "단위"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Warehouse"
+msgstr "창고"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_label_printer__warehouse_id
+msgid "Where it stands, shown in the app."
+msgstr "프린터가 있는 곳으로, 앱에 표시됩니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_label_template__width
+msgid "Width (mm)"
+msgstr "너비 (mm)"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_label_template_form
+msgid "e.g. Product 50 × 30"
+msgstr "예: 제품 50 × 30"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_label.py:0
+msgid ""
+"“%s” cannot be printed: the Odoo server has no font for these letters. "
+"Install one on the server, e.g. the package fonts-noto-core."
+msgstr ""
+"“%s”을(를) 인쇄할 수 없습니다. Odoo 서버에 이 문자의 글꼴이 없습니다. 서버에 글꼴을 설치하세요(예: fonts-noto-"
+"core 패키지)."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%(code)s already is a code of %(product)s."
+msgstr "%(code)s은(는) 이미 %(product)s의 코드입니다."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "%s is not a receipt."
+msgstr "%s은(는) 입고가 아닙니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__quantity
+msgid "24 for the code of a box of 24."
+msgstr "24개들이 상자의 코드는 24."
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "A code stands for at least one unit."
+msgstr "코드는 최소 1개 단위를 나타내야 합니다."
+
+#. module: mobile_stock
+#: model:ir.actions.act_window,name:mobile_stock.mobile_product_code_action
+#: model:ir.ui.menu,name:mobile_stock.menu_mobile_product_code
+msgid "Additional Codes"
+msgstr "추가 코드"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_product_code
+msgid "Additional Product Code"
+msgstr "제품 추가 코드"
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_list
+msgid "Assigned by"
+msgstr "지정한 사람"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__picking_id
+msgid "Assigned on"
+msgstr "지정한 입고"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__batch
+msgid "Batch"
+msgstr "전송 묶음"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid ""
+"Codes of suppliers that are not the barcode of the product. Clerks assign them on the phone while receiving;\n"
+"            confirm them here and the app knows them on every transfer."
+msgstr ""
+"제품 바코드와 다른 공급업체 코드입니다. 직원이 입고 중 휴대폰에서 지정하며, 여기서 확인하면 앱이 모든 이동에서 인식합니다."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__confirmed
+msgid "Confirmed"
+msgstr "확인됨"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__failed
+msgid "Failed"
+msgstr "실패"
+
+#. module: mobile_stock
+#: model_terms:ir.actions.act_window,help:mobile_stock.mobile_product_code_action
+msgid "No additional codes yet"
+msgstr "아직 추가 코드가 없습니다"
+
+#. module: mobile_stock
+#: model:ir.model.fields,help:mobile_stock.field_mobile_product_code__confirmed
+msgid ""
+"Not confirmed: assigned by a clerk, used on that receipt only. Confirmed: "
+"known everywhere in the app."
+msgstr "미확인: 직원이 지정했으며 해당 입고에서만 사용. 확인됨: 앱 전체에서 인식."
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_receive_batch__picking_id
+msgid "Picking"
+msgstr "이동"
+
+#. module: mobile_stock
+#: model:ir.model,name:mobile_stock.model_mobile_receive_batch
+msgid "Received Batch of Counts"
+msgstr "수신한 수량 묶음"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__partner_id
+msgid "Supplier"
+msgstr "공급업체"
+
+#. module: mobile_stock
+#. odoo-python
+#: code:addons/mobile_stock/models/mobile_receive.py:0
+msgid "This product is not on the receipt."
+msgstr "이 제품은 입고에 없습니다."
+
+#. module: mobile_stock
+#: model_terms:ir.ui.view,arch_db:mobile_stock.mobile_product_code_search
+msgid "To confirm"
+msgstr "확인 필요"
+
+#. module: mobile_stock
+#: model:ir.model.fields,field_description:mobile_stock.field_mobile_product_code__quantity
+msgid "Units per scan"
+msgstr "스캔당 수량"

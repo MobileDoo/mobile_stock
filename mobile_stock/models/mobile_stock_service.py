@@ -171,7 +171,7 @@ class MobileStockService(models.AbstractModel):
             tracked = move.product_id.tracking != 'none'
             lines.append({
                 # Lots counted on the phone; before that, the lots Odoo reserved (a suggestion).
-                'lots': [{'name': ml.lot_id.name or ml.lot_name, 'quantity': ml.quantity,
+                'lots': [{'id': ml.lot_id.id, 'name': ml.lot_id.name or ml.lot_name, 'quantity': ml.quantity,
                           'location': self._ref(ml.location_id)}
                          for ml in move.move_line_ids if move.picked and (ml.lot_id or ml.lot_name)] if tracked else [],
                 'suggested_lots': [{'name': ml.lot_id.name, 'quantity': ml.quantity, 'location': self._ref(ml.location_id)}
@@ -344,8 +344,9 @@ class MobileStockService(models.AbstractModel):
         if product.tracking != 'none' and not self._lot_optional(move):
             # Which lot? The app asks (scan the lot label, type it or pick one in stock).
             return dict(self._picking_data(picking, move), lot_needed_move_id=move.id)
-        qty = product.uom_id._compute_quantity(qty, move.product_uom)
-        self._set_move_quantity(move, self._counted(move) + qty)
+        # Counted in units of the product: 12 bottles are 1 dozen, not 12 x 0.09.
+        units = self._units(move, self._counted(move)) + qty
+        self._set_move_quantity(move, self._to_line_uom(move, units))
         return self._picking_data(picking, move)
 
     @api.model
@@ -360,7 +361,7 @@ class MobileStockService(models.AbstractModel):
         current = sum(self._lot_lines(move, lot, lot.name).mapped('quantity')) if move.picked else 0.0
         if product.tracking == 'serial' and current:
             raise UserError(_('Serial number %s is already on this transfer.', lot.name))
-        self._set_lot_quantity(move, lot.name, current + 1.0)
+        self._set_lot_quantity(move, lot.name, self._to_line_uom(move, self._units(move, current) + 1.0))
         return self._picking_data(picking, move)
 
     @api.model
